@@ -14,7 +14,7 @@ LAST_LINE = (
     "Tell my charger I loved it, tell the group chat I saw "
     "everything, and please - nobody screenshot this death."
 )
-CHAR_CAP = 160
+CHAR_CAP = 160  # competition cap, characters, newline excluded
 
 
 def acceptable(line: str) -> tuple[bool, str]:
